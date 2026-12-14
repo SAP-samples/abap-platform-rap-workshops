@@ -366,7 +366,7 @@ It means that the CUT is a complex EML statement which includes  `CREATE`, `EXEC
   
     Select the BO behavior definition **`ZRAP400_I_Travel_####`** in the _**Project Explorer**_, right-click on it and select _**Run as > ABAP Unit Test**_ ( **Ctrl+Shift+F10**) from the context menu to executed all its related unit tests. 
     
-    All units tests related to this behavior definition are executed and displayed under _**Forign Tests**_ in the _**ABAP Unit**_ view. Therefore, the unit tests written in the [Exercise 2](https://github.tools.sap/D040081/rap_workshops/blob/master/rap4xx/rap400/exercises/ex2/README.md) have also been executed.
+    All units tests related to this behavior definition are executed and displayed under _**Forign Tests**_ in the _**ABAP Unit**_ view. Therefore, the unit tests written in the [Exercise 2](../ex2/README.md) have also been executed.
    
     ![Test Relations – Behavior Definition](images/testrelations02.png)
     
